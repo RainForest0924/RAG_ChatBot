@@ -1,13 +1,54 @@
-.env
+# ========================================
+# Sensitive information
+# ========================================
+
+.streamlit/secrets.toml
+secrets.toml
+
 Env/
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+service-account*.json
+
+# ========================================
+# Python environment
+# ========================================
+
+.venv/
+venv/
 __pycache__/
-GPTAnswer.docx
+*.py[cod]
+
+# ========================================
+# Logs and temporary files
+# ========================================
+
+*.log
+logs/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ========================================
+# Private data
+# ========================================
+
+private_data/
+chat_history/
+
 *.db
 .agents/
 .codex/
-.streamlit/
 .vscode/
 .git/
 .github/
-specification.md
-output.log
+.deepeval/
+Learning/
+.devcontainer/

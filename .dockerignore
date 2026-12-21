@@ -1,14 +1,41 @@
-.git
-.agents
-.codex
-.devcontainer
-.vscode
-.streamlit
-Env
-__pycache__
-*.pyc
+# Secrets
+.streamlit/secrets.toml
+**/secrets.toml
 .env
-*.db
+.env.*
+**/.env
+**/.env.*
+Env/
+
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+service-account*.json
+
+# Git
+.git/
+.gitignore
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE and Agent
+.vscode/
+.codex/
+.git/
+.agents/
+.devcontainer/
+.deepeval/
+
+# Private data
+logs/
 *.log
-GPTAnswer.docx
-temp_symptom.txt
+private_data/
+chat_history/
+*.db
