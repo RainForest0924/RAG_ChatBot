@@ -28,7 +28,6 @@ __pycache__/
 # IDE and Agent
 .vscode/
 .codex/
-.git/
 .agents/
 .devcontainer/
 .deepeval/
